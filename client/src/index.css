@@ -1,0 +1,130 @@
+/* =========================================================
+   Design tokens. Change a colour here and the whole app follows.
+   The highlighter colours (mk-*) are the product's signature:
+   they mirror how a person would mark up a client's email.
+   ========================================================= */
+:root {
+  color-scheme: light;
+
+  --font-display: "Bricolage Grotesque", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --bg: #f3f5fb;
+  --surface: #ffffff;
+  --surface-2: #f7f8fd;
+  --line: #e0e4f0;
+  --line-strong: #c6cde0;
+
+  --ink: #0f1b33;
+  --ink-2: #43506b;
+  --ink-3: #66718a;
+
+  --brand: #3547e8;
+  --brand-strong: #2434c4;
+  --brand-soft: #e8ebfe;
+  --on-brand: #ffffff;
+
+  --ok: #127a3d;
+  --ok-soft: #e0f5e8;
+  --ok-mark: #bfebd0;
+  --warn: #8a5600;
+  --warn-soft: #fff1cc;
+  --warn-mark: #ffe08a;
+  --bad: #b3261e;
+  --bad-soft: #ffe6e3;
+  --vague: #6b3fd4;
+  --vague-soft: #eee7ff;
+
+  --focus: 0 0 0 3px rgba(53, 71, 232, 0.35);
+  --drawer-shadow: -12px 0 40px rgba(15, 27, 51, 0.16);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0b1220;
+  --surface: #121a2e;
+  --surface-2: #17213a;
+  --line: #243051;
+  --line-strong: #34426b;
+
+  --ink: #e8ecf8;
+  --ink-2: #b0b9d2;
+  --ink-3: #8f9ab6;
+
+  --brand: #8392ff;
+  --brand-strong: #a3afff;
+  --brand-soft: #1d2650;
+  --on-brand: #0b1220;
+
+  --ok: #6fe0a0;
+  --ok-soft: #12331f;
+  --ok-mark: #1d5a37;
+  --warn: #ffcf66;
+  --warn-soft: #3a2c0a;
+  --warn-mark: #6a4c0c;
+  --bad: #ff8f86;
+  --bad-soft: #3d1a18;
+  --vague: #b79bff;
+  --vague-soft: #2a2050;
+
+  --focus: 0 0 0 3px rgba(131, 146, 255, 0.45);
+  --drawer-shadow: -12px 0 40px rgba(0, 0, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, p, figure, ul, ol {
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+
+button, input, textarea, select {
+  font: inherit;
+  color: inherit;
+}
+
+ul, ol {
+  padding: 0;
+  list-style: none;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+  border-radius: 6px;
+}
+
+::selection {
+  background: var(--brand-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
